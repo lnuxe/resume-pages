@@ -1,4 +1,4 @@
-import{r as We,j as yt}from"./index-BgcxkDqU.js";function ax(r){return r&&r.__esModule&&Object.prototype.hasOwnProperty.call(r,"default")?r.default:r}/**
+import{r as We,j as yt}from"./index-GHFFkl4V.js";function ax(r){return r&&r.__esModule&&Object.prototype.hasOwnProperty.call(r,"default")?r.default:r}/**
  * @license
  * Copyright 2010-2024 Three.js Authors
  * SPDX-License-Identifier: MIT
